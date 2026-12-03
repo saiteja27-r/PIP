@@ -52,6 +52,8 @@ if str1 == str2:
 else:
     print('both strings are not equal:')
 
+
+# Logical operators
 #checking the given number is btw 10 & 50 
 num = int(input('enter the number:'))
 
